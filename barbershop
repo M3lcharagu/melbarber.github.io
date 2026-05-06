@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Cuts Barbershop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+    background: #000;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.services div {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 20px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fresh Cuts Barbershop</h1>
+    <p>Clean Cuts. Sharp Style.</p>
+    <button onclick="callNow()">Call Now</button>
+</header>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div>Haircut - KSh 300</div>
+        <div>Beard Trim - KSh 200</div>
+        <div>Full Grooming - KSh 500</div>
+    </div>
+</section>
+
+<section>
+    <h2>About Us</h2>
+    <p>We provide top-quality grooming with precision and style. Visit us for the best cuts in town.</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>📞 0712345678</p>
+    <p>📍 Ruiru, Kenya</p>
+</section>
+
+<script>
+function callNow() {
+    window.location.href = "tel:0712345678";
+}
+</script>
+
+</body>
+</html>
